@@ -1,0 +1,30 @@
+name: BaseUtils
+version: 1.0.0
+main: me.levikehh.baseutils.BaseUtils
+api-version: 1.21.9
+author: levikethingz
+description: Handy set of tools / helpers on a survival minecraft server
+
+commands:
+  baseutils:
+    description: BaseUtils root
+    usage: /baseutils
+    aliases: ["bu", "utils"]
+  prison:
+    description: Prison root
+    usage: /prison
+  enderchest:
+    description: Enderchest root
+    usage: /enderchest
+    aliases: ["ec"]
+  switch-world:
+    description: World switcher root
+    usage: /switch-world <world> [x] [y] [z]
+    aliases: ["sw"]
+  world-creator:
+    description: World creator root
+    usage: /world-creator
+    aliases: ["wc"]
+
+permissions:
+  basutils.debug: { default: op }
